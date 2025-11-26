@@ -1,0 +1,13 @@
+PDF Merger V1.0.0
+
+Simple PDF Merging app
+Features: Add pdf (pop-up)
+          Move selection Up or Down (effects merge priority) 
+          Reset (clears all selections from priority list)
+          Merge PDF's (Execute action, pop-up, save) 
+
+Python source code can be found in pdf_merger.py
+.exe located in dist folder
+
+Stand alone commercial merger apps/services are expensive, so here's a free one
+Enjoy!
